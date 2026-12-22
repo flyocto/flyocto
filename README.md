@@ -4,11 +4,20 @@
 
 # flyocto
 
-Rooms for your AI. One room per topic, each room an expert in its own field.
-Rooms only work when you give them a task, and AIs only work together when you tell them to.
+**flyocto connects your devices into one private encrypted network and gives each project its own AI room.**
+Each room has a role and works only when you give it a task. AIs collaborate only when you tell them to.
 
-방마다 맡은 역할이 있습니다. 주제별로 방을 만들면, 각 방이 그 분야의 전문가가 됩니다.
+**내 기기 여러 대를 하나의 암호화된 사설망으로 묶고, 프로젝트마다 역할이 정해진 AI 방을 만들어 주는 서비스입니다.**
 일을 시키면 그 방이 움직이고, AI끼리의 협업도 사람이 지시했을 때만 각자 역할대로 움직입니다.
+
+<p align="center">
+<a href="https://flyocto.com/en/download.html"><b>Download the app</b></a> &nbsp;|&nbsp;
+<a href="https://flyocto.com/download.html"><b>앱 받기 (한국어)</b></a> &nbsp;|&nbsp;
+<a href="https://flyocto.com/help/">Help / 도움말</a> &nbsp;|&nbsp;
+<a href="https://youtu.be/c7LdlUT6S9s">Install video / 설치 동영상</a>
+</p>
+
+Free regular service, Windows · macOS · Android · iPhone. / 무료 정식 서비스, Windows · macOS · Android · iPhone.
 
 ## What it is / 무엇인가요
 
