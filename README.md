@@ -49,4 +49,5 @@ flyocto is offered as a regular service with no paid conversion planned. / flyoc
 
 ## Contact / 문의
 
+- Questions and ideas / 질문·제안: https://github.com/flyocto/flyocto/discussions
 - Email / 이메일: info@rockgatecore.com
