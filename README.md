@@ -19,4 +19,21 @@ Rooms only work when you give them a task, and AIs only work together when you t
 - You are the one who decides and takes responsibility. The AI prepares, you approve. / 결정하고 책임지는 것은 사람입니다. AI는 준비하고, 사람이 승인합니다.
 - Knowledge stays in files and rooms, not inside one chat window. / 지식은 한 대화창이 아니라 방과 파일에 쌓입니다.
 
+## Get started / 시작하기
+
+Sign-up happens inside the flyocto app. / 가입은 flyocto 앱 안에서 합니다.
+
+1. Download the app for Windows, macOS, Android or iPhone. / Windows·macOS·Android·iPhone용 앱을 받습니다.
+   - https://flyocto.com/en/download.html (English)
+   - https://flyocto.com/download.html (한국어)
+2. Open the app, then sign up and log in. / 앱을 열고 가입한 뒤 로그인합니다.
+3. Log in with the same account on a second device. When it shows as online in your device list, you are connected. / 두 번째 기기에서도 같은 계정으로 로그인합니다. 기기 목록에 "온라인"으로 뜨면 연결이 끝난 것입니다.
+
+- Install video (Korean) / 설치 동영상(한국어): https://youtu.be/c7LdlUT6S9s
+- Help / 도움말: https://flyocto.com/help/
+
 flyocto is offered as a regular service with no paid conversion planned. / flyocto는 유료 전환 없이 정식 서비스로 운영합니다.
+
+## Contact / 문의
+
+- Email / 이메일: info@rockgatecore.com
