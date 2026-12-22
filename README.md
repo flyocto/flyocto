@@ -1,3 +1,7 @@
+<p align="center">
+<img src="official-logo.svg" alt="flyocto" width="220">
+</p>
+
 # flyocto
 
 Rooms for your AI. One room per topic, each room an expert in its own field.
