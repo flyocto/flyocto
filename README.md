@@ -1,0 +1,22 @@
+# flyocto
+
+Rooms for your AI. One room per topic, each room an expert in its own field.
+Rooms only work when you give them a task, and AIs only work together when you tell them to.
+
+방마다 맡은 역할이 있습니다. 주제별로 방을 만들면, 각 방이 그 분야의 전문가가 됩니다.
+일을 시키면 그 방이 움직이고, AI끼리의 협업도 사람이 지시했을 때만 각자 역할대로 움직입니다.
+
+## What it is / 무엇인가요
+
+- Your devices join one private encrypted network. / 내 기기들이 하나의 암호화된 사설망으로 묶입니다.
+- Each project room has its own folder and a plan document that its AI reads first. / 방마다 폴더와 계획 문서가 있고, AI가 가장 먼저 그것을 읽습니다.
+- You tell a room what to do, and it works on the device you chose. / 방에 일을 시키면, 정한 기기에서 그 방이 일합니다.
+- When one task needs more than one device, you decide which rooms or devices join. They do not keep asking each other questions on their own. / 일이 여러 기기에 걸칠 때도 어느 방·기기가 맡을지는 사람이 정합니다. AI끼리 알아서 질문을 계속 만들어내지 않습니다.
+- Results and decisions stay in the room as files you can read. / 결과와 결정은 방 안에 파일로 남아, 사람이 읽고 확인할 수 있습니다.
+
+## Why / 왜 이렇게 만들었나요
+
+- You are the one who decides and takes responsibility. The AI prepares, you approve. / 결정하고 책임지는 것은 사람입니다. AI는 준비하고, 사람이 승인합니다.
+- Knowledge stays in files and rooms, not inside one chat window. / 지식은 한 대화창이 아니라 방과 파일에 쌓입니다.
+
+flyocto is offered as a regular service with no paid conversion planned. / flyocto는 유료 전환 없이 정식 서비스로 운영합니다.
